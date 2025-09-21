@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Personal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+    <style>
+        body {
+            font-family: Tw Cen MT, "Poopins" , helvatica;
+            margin: 0;
+            padding: 0;
+            background: #fdfdfc;
+            color: #1f1f1f;
+        }
+        header {
+            background: #8faa73; /* Verde matcha */
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }
+        header img {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 4px solid #f9c9d1; 
+            margin-bottom: 10px;
+        }
+        section {
+            max-width: 800px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h1, h2 {
+            color: #364737; /* Verde más oscuro */
+            font-family: "Poppins", sans-serif;
+        }
+        .gustos {
+            list-style: "🌸 ";
+            padding-left: 20px;
+        }
+        a {
+            color: #d06f82; /* Rosa */
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #8faa73;
+            color: white;
+            margin-top: 20px;
+        }
+        .galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+.galeria img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+.galeria img:hover {
+    transform: scale(1.05);
+}
+.info-extra {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-family: "Poppins", sans-serif;
+}
+.info-extra th {
+    background: #8faa73; /* Verde matcha */
+    color: white;
+    padding: 10px;
+    text-align: left;
+}
+.info-extra td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+.info-extra tr:hover {
+    background: #f9c9d1; /* Rosa clarito */
+}
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <!-- Cambia el src con tu foto -->
+        <img src="fotitoyo.jpg" alt="Foto de perfil">
+        <h1>¡Holaaa soy isa !</h1>
+        <p> 🌿Bienvenides a mi página personal 🌿</p>
+    </header>
+
+    <section>
+        <h2>Sobre mí</h2>
+        <p>Me llamo <strong>Isabela</strong>, tengo 21 años y soy de León Gto. Soy cancer y mi MBTI es INFJ,
+             me encantan los perritos y mi color favorito es el azul pero el verde me encanta visualmente.
+            Actualmente estudio pero a medio tiempo soy diseñadora. Soy del grupo LEVN 402.</p>
+    </section>
+
+    <section>
+        <h2>Mis gustos</h2>
+        <ul class="gustos">
+            <li>Escuchar música</li>
+            <ul type="disc">
+                <li> Lana del rey </li>
+                <li> BTS </li>
+                <li> lATIN MAFIA </li>
+            </ul>
+            <li>Leer libros/ Comics</li>
+            <li>Dibujar e ilustrar</li>
+            </ul>
+    </section>
+    <section>
+    <h2>Mis ilustraciones</h2>
+    <div class="galeria">
+        <img src="peliroja bonita.png" alt="Ilustración 1">
+        <img src="payasita.png" alt="Ilustración 2">
+        <img src="clown.png" alt="Ilustración 3">
+        <img src="DIBUJITO hu.png" alt="Ilustración 4">
+        <img src="Comidita Coreana.png" alt="Ilustración 4">
+        <img src="yop.jpg" alt="Ilustración 4">
+
+    </div>
+</section>
+<section>
+    <h2>Más sobre mí</h2>
+    <table class="info-extra">
+        <tr>
+            <th>Dato</th>
+            <th>Descripción</th>
+        </tr>
+        <tr>
+            <td>Cancion Fav</td>
+            <td>Perfecta- Miranda</td>
+        </tr>
+        <tr>
+            <td>Artista Fav</td>
+            <td>BTS</td>
+        </tr>
+        <tr>
+            <td>Comida favorita</td>
+            <td>Hamburgesas</td>
+        </tr>
+        <tr>
+            <td>Serie favorita</td>
+            <td>One Piece ☠️</td>
+        </tr>
+        <tr>
+            <td>Animal favorito</td>
+            <td>Venados</td>
+        </tr>
+    </table>
+</section>
+
+
+    <section>
+        <h2>Contacto</h2>
+        <p>Puedes escribirme a: <a href="itsmeisabelair@gmail.com">itsmeisabelair@gmail.com</a></p>
+        <div class="redes">
+            <p>📸 Instagram personal: <a href="https://www.instagram.com/laschanclitasdeluffy" target="_blank">@laschanclitasdeluffy</a></p>
+            <p>🎨 Instagram artista: <a href="https://www.instagram.com/isepunk_" target="_blank">@isepunk_</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 - Mi Página Personal</p>
+    </footer>
+
+</body>
+</html>
